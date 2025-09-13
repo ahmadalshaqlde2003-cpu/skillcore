@@ -1,0 +1,6 @@
+@SkillOva.Api_HostAddress = http://localhost:5217
+
+GET {{SkillOva.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
